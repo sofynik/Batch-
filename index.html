@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>batch* — кофейня партий</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/form.css" />
+  </head>
+  <body>
+    <div class="site-bg" aria-hidden="true"></div>
+
+    <div class="bg-layer" aria-hidden="true">
+      <img class="bg-blob bg-blob--1" src="./assets/img/back.svg" alt="" />
+      <img class="bg-blob bg-blob--2" src="./assets/img/back.svg" alt="" />
+    </div>
+
+    <div class="bloom-layer" aria-hidden="true">
+      <img class="bloom bloom--1" src="./assets/img/glassbloom.svg" alt="" />
+      <img class="bloom bloom--2" src="./assets/img/glassbloom.svg" alt="" />
+      <img class="bloom bloom--3" src="./assets/img/glassbloom.svg" alt="" />
+      <img class="bloom bloom--4" src="./assets/img/glassbloom.svg" alt="" />
+      <img class="bloom bloom--5" src="./assets/img/glassbloom.svg" alt="" />
+    </div>
+
+    <header class="header">
+      <a class="header__icon" href="#home" aria-label="batch">
+        <img src="./assets/img/logomini.svg" alt="" />
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#home">[Главная страница]</a>
+        <a href="./menu.html">Меню</a>
+        <a href="#about" data-about-trigger>О нас</a>
+        <a href="./news.html">Новости</a>
+        <a href="./history.html">История создания</a>
+      </nav>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Главная">
+        <img class="hero__logo" src="./assets/img/logo.svg" alt="batch" />
+        <div class="hero__pill"></div>
+        <a class="hero__scroll" href="#stats" aria-label="Листать вниз">↓</a>
+      </section>
+
+      <section class="stats" id="stats" aria-label="Цифры о кофейне">
+        <article class="stats__item">
+          <strong>32</strong>
+          <span>выпущенных партий</span>
+        </article>
+        <article class="stats__item">
+          <strong>10000+</strong>
+          <span>людей в программе лояльности</span>
+        </article>
+        <article class="stats__item">
+          <strong>4.9</strong>
+          <span>оценка на яндекс картах</span>
+        </article>
+        <article class="stats__item">
+          <strong>15000+</strong>
+          <span>выполненных заказов</span>
+        </article>
+      </section>
+
+      <section class="about" id="about" aria-label="О кофейне">
+        <p class="about__card">
+          Батч — кофейня с уникальным форматом партий. Каждая неделя новая
+          партия. Вкусы доступны до конца актуальной недели.
+        </p>
+        <p class="about__note">
+          Пропустите сейчас и больше не сможете попробовать уникальные вкусы
+          созданные нашими технологами с использованием высококачественных
+          кофейных зёрен, фруктов, ягод, орехов и других незабываемых вкусовых
+          сочетаний.
+        </p>
+      </section>
+
+      <section class="batch" id="batch" aria-label="Актуальная партия">
+        <h2 class="batch__title">Актуальная партия:</h2>
+
+        <div class="batch__list">
+          <a class="product" href="./404/404.html">
+            <div class="product__media">
+              <img src="./assets/img/drink1.jpg" alt="Ice matcha" />
+              <span class="product__price">430 р.</span>
+              <p class="product__delivery">доставка будет в течении 30 минут</p>
+            </div>
+            <h3 class="product__name">Ice matcha</h3>
+            <ul class="product__tags">
+              <li>Matcha</li>
+              <li>Ice latte</li>
+              <li>34</li>
+              <li>Matcha</li>
+            </ul>
+          </a>
+
+          <a class="product product--main" href="./404/404.html">
+            <div class="product__media">
+              <img src="./assets/img/drink2.jpg" alt="Ice matcha" />
+              <span class="product__price">430 р.</span>
+              <p class="product__delivery">доставка будет в течении 30 минут</p>
+            </div>
+            <h3 class="product__name">Ice matcha</h3>
+            <ul class="product__tags">
+              <li>Matcha</li>
+              <li>Ice latte</li>
+              <li>34</li>
+              <li>Matcha</li>
+            </ul>
+          </a>
+
+          <a class="product" href="./404/404.html">
+            <div class="product__media">
+              <img src="./assets/img/drink3.jpg" alt="Ice matcha" />
+              <span class="product__price">430 р.</span>
+              <p class="product__delivery">доставка будет в течении 30 минут</p>
+            </div>
+            <h3 class="product__name">Ice matcha</h3>
+            <ul class="product__tags">
+              <li>Matcha</li>
+              <li>Ice latte</li>
+              <li>34</li>
+              <li>Matcha</li>
+            </ul>
+          </a>
+        </div>
+      </section>
+
+      <section class="reviews" id="reviews" aria-label="Отзывы">
+        <div class="reviews__head">
+          <h2 class="reviews__title">Что говорят люди?</h2>
+          <p class="reviews__subtitle">Рецензии наших клиентов о каждой партии</p>
+        </div>
+
+        <div class="reviews__list">
+          <article class="review">
+            <h3 class="review__title">Пример отзыва покупателей</h3>
+            <p class="review__text">
+              Пример отзыва покупателей, пример отзыва, новая партия крутая супер
+              нравится ставлю лайк! Пример отзыва покупателей, пример отзыва,
+              новая партия крутая супер нравится ставлю лайк!
+            </p>
+          </article>
+          <article class="review">
+            <h3 class="review__title">Пример отзыва покупателей</h3>
+            <p class="review__text">
+              Пример отзыва покупателей, пример отзыва, новая партия крутая супер
+              нравится ставлю лайк! Пример отзыва покупателей, пример отзыва,
+              новая партия крутая супер нравится ставлю лайк!
+            </p>
+          </article>
+          <article class="review">
+            <h3 class="review__title">Пример отзыва покупателей</h3>
+            <p class="review__text">
+              Пример отзыва покупателей, пример отзыва, новая партия крутая
+              нравится ставлю лайк! Пример отзыва покупателей, пример отзыва,
+              новая партия крутая супер нравится ставлю лайк!
+            </p>
+          </article>
+          <article class="review">
+            <h3 class="review__title">Пример отзыва покупателей</h3>
+            <p class="review__text">
+              Пример отзыва покупателей, пример отзыва, новая партия крутая
+              нравится ставлю лайк! Пример отзыва покупателей, пример отзыва,
+              новая партия крутая супер нравится ставлю лайк!
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="photo" aria-label="Атмосфера кофейни">
+        <img src="./assets/img/photo.png" alt="Кофе в кофейне batch" />
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="footer__logo" href="#home" aria-label="batch">
+        <img src="./assets/img/logo.svg" alt="batch" />
+      </a>
+      <address class="footer__contacts">
+        <a href="tel:+79571234567">+7(957)123-45-67</a>
+        <span>ул. Малая Пионерская, д.12</span>
+        <a href="mailto:batch@gmail.com">batch@gmail.com</a>
+      </address>
+    </footer>
+
+    <section class="signup-modal" aria-hidden="true" aria-labelledby="signup-title">
+      <div class="signup-modal__backdrop" data-modal-close></div>
+      <div class="signup-modal__dialog" role="dialog" aria-modal="true">
+        <button class="signup-modal__close" type="button" aria-label="Закрыть форму" data-modal-close>×</button>
+        <h2 id="signup-title">Присоединяйтесь к нам</h2>
+        <form class="signup-form">
+          <p class="signup-form__lead">Копите и тратьте баллы</p>
+          <div class="signup-form__fields">
+            <label>Имя<input name="name" required autocomplete="given-name" /></label>
+            <label>Фамилия<input name="surname" required autocomplete="family-name" /></label>
+            <label>Номер телефона<input name="phone" type="tel" required autocomplete="tel" /></label>
+            <label>Почта<input name="email" type="email" required autocomplete="email" /></label>
+          </div>
+          <fieldset class="signup-form__gender">
+            <legend>Пол</legend>
+            <label><input type="radio" name="gender" value="female" required /> Женский</label>
+            <label><input type="radio" name="gender" value="male" /> Мужской</label>
+          </fieldset>
+          <label class="signup-form__birthday">День рождения<input name="birthday" type="date" required /></label>
+          <button class="signup-form__submit" type="submit">Отправить</button>
+        </form>
+        <div class="signup-success" hidden>
+          <p>Спасибо!</p>
+          <span>Мы рады, что вы присоединились к batch*.</span>
+          <button type="button" data-modal-close>Закрыть</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/nav.js"></script>
+    <script src="./js/form.js"></script>
+  </body>
+</html>

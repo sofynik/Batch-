@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Новости — batch*</title>
+    <link rel="stylesheet" href="./css/news.css" />
+    <link rel="stylesheet" href="./css/form.css" />
+  </head>
+  <body>
+    <main class="news-page">
+      <header class="news-header">
+        <a class="news-header__logo" href="./index.html" aria-label="На главную">
+          <img src="./assets/img/logomini.svg" alt="" />
+        </a>
+        <nav class="news-nav" aria-label="Основная навигация">
+          <a href="./index.html#home">Главная страница</a>
+          <a href="./menu.html">Меню</a>
+          <a href="./index.html#about" data-about-trigger>О нас</a>
+          <a aria-current="page" href="./news.html">Новости</a>
+          <a href="./history.html">История создания</a>
+        </nav>
+        <button class="news-menu" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+      <section class="news-content" aria-label="Новости batch">
+        <div class="news-grid">
+          <a class="news-card" href="./404/404.html"><img src="./assets/img/tic1.png" alt="Новости batch: разберём по пунктам" /></a>
+          <a class="news-card" href="./404/404.html"><img src="./assets/img/tic2.png" alt="Новости batch: разберём по пунктам" /></a>
+          <a class="news-card" href="./404/404.html"><img src="./assets/img/tic3.png" alt="Новости batch: разберём по пунктам" /></a>
+        </div>
+      </section>
+    </main>
+    <section class="signup-modal" aria-hidden="true" aria-labelledby="signup-title">
+      <div class="signup-modal__backdrop" data-modal-close></div>
+      <div class="signup-modal__dialog" role="dialog" aria-modal="true">
+        <button class="signup-modal__close" type="button" aria-label="Закрыть форму" data-modal-close>×</button>
+        <h2 id="signup-title">Присоединяйтесь к нам</h2>
+        <form class="signup-form">
+          <p class="signup-form__lead">Копите и тратьте баллы</p>
+          <div class="signup-form__fields">
+            <label>Имя<input name="name" required autocomplete="given-name" /></label>
+            <label>Фамилия<input name="surname" required autocomplete="family-name" /></label>
+            <label>Номер телефона<input name="phone" type="tel" required autocomplete="tel" /></label>
+            <label>Почта<input name="email" type="email" required autocomplete="email" /></label>
+          </div>
+          <fieldset class="signup-form__gender">
+            <legend>Пол</legend>
+            <label><input type="radio" name="gender" value="female" required /> Женский</label>
+            <label><input type="radio" name="gender" value="male" /> Мужской</label>
+          </fieldset>
+          <label class="signup-form__birthday">День рождения<input name="birthday" type="date" required /></label>
+          <button class="signup-form__submit" type="submit">Отправить</button>
+        </form>
+        <div class="signup-success" hidden>
+          <p>Спасибо!</p>
+          <span>Мы рады, что вы присоединились к batch*.</span>
+          <button type="button" data-modal-close>Закрыть</button>
+        </div>
+      </div>
+    </section>
+    <script src="./js/news-nav.js"></script>
+    <script src="./js/form.js"></script>
+  </body>
+</html>

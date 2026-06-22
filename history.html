@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>История создания — batch*</title>
+    <link rel="stylesheet" href="./css/history.css" />
+    <link rel="stylesheet" href="./css/form.css" />
+  </head>
+  <body class="history-page">
+    <header class="history-header">
+      <a class="history-header__logo" href="./index.html" aria-label="На главную">
+        <img src="./assets/img/logomini.svg" alt="" />
+      </a>
+      <nav class="history-nav" aria-label="Основная навигация">
+        <a href="./index.html#home">Главная страница</a>
+        <a href="./menu.html">Меню</a>
+        <a href="./index.html#about" data-about-trigger>О нас</a>
+        <a href="./news.html">Новости</a>
+        <a aria-current="page" href="./history.html">История создания</a>
+      </nav>
+      <button class="history-menu" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="history-hero" aria-labelledby="history-title">
+        <div class="history-hero__stage">
+          <div class="history-hero__note" id="history-title">FOMO — эффект,<br />который управляет<br />твоей жизнью</div>
+        </div>
+        <div class="history-gallery" aria-label="История проекта в фотографиях">
+          <img src="./assets/img/pic2.png" alt="Команда batch за работой" />
+          <img src="./assets/img/pic3.png" alt="Процесс создания напитков" />
+          <img src="./assets/img/pic4.png" alt="Детали кофейни batch" />
+        </div>
+      </section>
+
+      <section class="history-story" aria-label="О проекте">
+        <p>
+          История batch* началась с желания сделать кофейню, в которую хочется
+          возвращаться за новым впечатлением. Мы работаем с сезонными вкусами,
+          чтобы каждая партия была короткой, живой и запоминающейся.
+        </p>
+      </section>
+
+      <section class="history-actions" aria-label="Материалы о проекте">
+        <a class="history-button" href="#interactive">Скачать</a>
+        <a class="history-button" href="mailto:batch@gmail.com?subject=Заказ%20физической%20версии">Заказать физическую версию</a>
+      </section>
+
+      <section class="history-interactive" id="interactive" aria-labelledby="interactive-title">
+        <h1 id="interactive-title">Интерактивный сайт</h1>
+        <p>Предлагаем вам погрузиться в историю batch* с помощью созданного нами сайта.</p>
+        <div class="history-interactive__screen">
+          <img src="./assets/img/pic5.png" alt="Интерактивная история batch" />
+          <a class="history-button" href="./index.html">Перейти</a>
+        </div>
+        <a class="history-button" href="./index.html#about">Узнать подробности</a>
+      </section>
+    </main>
+
+    <footer class="history-footer">
+      <img src="./assets/img/logo.svg" alt="batch*" />
+      <address>
+        <a href="tel:+79571234567">+7(957)123-45-67</a>
+        <span>ул. Малая Пионерская, д.12</span>
+        <a href="mailto:batch@gmail.com">batch@gmail.com</a>
+      </address>
+    </footer>
+    <section class="signup-modal" aria-hidden="true" aria-labelledby="signup-title">
+      <div class="signup-modal__backdrop" data-modal-close></div>
+      <div class="signup-modal__dialog" role="dialog" aria-modal="true">
+        <button class="signup-modal__close" type="button" aria-label="Закрыть форму" data-modal-close>×</button>
+        <h2 id="signup-title">Присоединяйтесь к нам</h2>
+        <form class="signup-form">
+          <p class="signup-form__lead">Копите и тратьте баллы</p>
+          <div class="signup-form__fields">
+            <label>Имя<input name="name" required autocomplete="given-name" /></label>
+            <label>Фамилия<input name="surname" required autocomplete="family-name" /></label>
+            <label>Номер телефона<input name="phone" type="tel" required autocomplete="tel" /></label>
+            <label>Почта<input name="email" type="email" required autocomplete="email" /></label>
+          </div>
+          <fieldset class="signup-form__gender">
+            <legend>Пол</legend>
+            <label><input type="radio" name="gender" value="female" required /> Женский</label>
+            <label><input type="radio" name="gender" value="male" /> Мужской</label>
+          </fieldset>
+          <label class="signup-form__birthday">День рождения<input name="birthday" type="date" required /></label>
+          <button class="signup-form__submit" type="submit">Отправить</button>
+        </form>
+        <div class="signup-success" hidden>
+          <p>Спасибо!</p>
+          <span>Мы рады, что вы присоединились к batch*.</span>
+          <button type="button" data-modal-close>Закрыть</button>
+        </div>
+      </div>
+    </section>
+    <script src="./js/history-nav.js"></script>
+    <script src="./js/form.js"></script>
+  </body>
+</html>

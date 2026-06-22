@@ -1,0 +1,56 @@
+@media (max-width: 1100px) {
+  .reviews__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .batch__list {
+    grid-template-columns: 1fr;
+    max-width: 460px;
+  }
+
+  .product--main {
+    transform: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 90px;
+    left: var(--pad);
+    right: var(--pad);
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 28px;
+    background: var(--card);
+  }
+
+  .nav.is-open {
+    display: flex;
+  }
+
+  .reviews__list {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer__contacts {
+    text-align: left;
+  }
+}
